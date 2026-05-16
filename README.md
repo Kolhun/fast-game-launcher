@@ -112,4 +112,4 @@ Planned improvements (not implemented yet):
 
 ## License
 
-Add a project license when publishing the repository.
+MIT.
